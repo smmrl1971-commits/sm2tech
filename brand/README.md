@@ -1,6 +1,6 @@
 # Marca sm2tech (rascunho)
 
-Direção escolhida: **S na palma**. Marca irmã do Grupo SM2: o S em faixas verdes do grupo dentro de um celular azul, ligando o grupo ao slogan "gestão do negócio na palma da mão".
+Direção escolhida: **S na palma**. Marca irmã do Grupo SM2: o S em faixas verdes do grupo (vetorizado a partir do logo do Grupo SM2) dentro de um celular azul, ligando o grupo ao slogan "gestão do negócio na palma da mão".
 
 > Rascunho: a marca ainda não passou por análise jurídica (INPI). Não registre nem imprima em grande quantidade antes disso.
 
@@ -18,6 +18,8 @@ Direção escolhida: **S na palma**. Marca irmã do Grupo SM2: o S em faixas ver
 | `assinatura-contato.html` | Assinatura de contato@sm2tech.com.br |
 | `assinatura-financeiro.html` | Assinatura de financeiro@sm2tech.com.br |
 | `assinatura-comercial.html` | Assinatura de comercial@sm2tech.com.br |
+| `referencias/grupo-sm2-logo.svg` / `.png` | Logo do Grupo SM2 redesenhado em vetor a partir da imagem pequena que tínhamos (não é o arquivo original do Canva) |
+| `referencias/grupo-sm2-simbolo.svg` | Só o símbolo do Grupo SM2 (S verde + torres azuis), em vetor |
 | `assinatura-simbolo.png` | Imagem usada pela assinatura (servida em sm2tech.com.br/brand/) |
 
 Os textos dos logos estão convertidos em curvas, então os SVGs aparecem iguais em qualquer computador, mesmo sem a fonte instalada.
