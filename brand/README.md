@@ -13,7 +13,7 @@ Direção escolhida: **S na palma**. Marca irmã do Grupo SM2: o S em faixas ver
 | `logo-sm2tech-sem-selo.svg` | Logo sem a linha "uma empresa Grupo SM2", para tamanhos pequenos (topo do site) |
 | `simbolo.svg` / `simbolo-negativo.svg` | Só o símbolo (celular com S), para fundo claro / escuro |
 | `icone-app.svg` | Símbolo em quadrado arredondado (ícone de app, favicon) |
-| `avatar.svg`, `avatar-1024.png`, `avatar-400.png` | Foto de perfil (Instagram, WhatsApp Business, LinkedIn, Facebook) |
+| `avatar.svg`, `avatar-1024.png`, `avatar-400.png` | Foto de perfil oficial: fundo azul SM2, celular branco e S verde (Instagram, WhatsApp Business, LinkedIn, Facebook). Use o de 1024 px para subir nas redes |
 | `assinatura-silvio.html` | Assinatura do Silvio Lima (CEO) |
 | `assinatura-contato.html` | Assinatura de contato@sm2tech.com.br |
 | `assinatura-financeiro.html` | Assinatura de financeiro@sm2tech.com.br |
