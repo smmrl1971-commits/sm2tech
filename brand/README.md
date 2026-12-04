@@ -51,3 +51,16 @@ Todas usam o WhatsApp (34) 99692-7676. A assinatura do Silvio usa o email contat
 1. Abra a assinatura desejada no navegador, por exemplo `https://sm2tech.com.br/brand/assinatura-financeiro.html`.
 2. Selecione toda a assinatura com o mouse e copie (Ctrl+C).
 3. No Gmail: Configurações > Ver todas as configurações > Geral > Assinatura > Criar nova. Cole (Ctrl+V) e salve.
+
+## Mascote: Celu
+
+O Celu é o celular do logo virando personagem. Fica em `mascote/`, em SVG (vetor) e PNG com fundo transparente (1000 px).
+
+| Arquivo | Uso |
+|---|---|
+| `mascote/celu-acenando` | Boas-vindas, posts de apresentação, site |
+| `mascote/celu-comemorando` | Novidades, metas batidas, datas especiais |
+| `mascote/celu-atendimento` | WhatsApp, suporte, "fale conosco" |
+| `mascote/celu-rosto` | Figurinha, ícone de chat, close em posts |
+
+Rascunho: ainda sem análise jurídica, como o resto da marca.
