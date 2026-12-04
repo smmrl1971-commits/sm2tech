@@ -64,3 +64,10 @@ O Celu é o celular do logo virando personagem. Fica em `mascote/`, em SVG (veto
 | `mascote/celu-rosto` | Figurinha, ícone de chat, close em posts |
 
 Rascunho: ainda sem análise jurídica, como o resto da marca.
+
+## Robô Bit
+
+| Arquivo | Uso |
+|---|---|
+| `mascote/bit-fundo-branco` | Robô Bit em fundo branco quadrado (posts, apresentações) |
+| `mascote/bit-avatar` | Robô Bit em círculo branco, pronto para foto de perfil |
