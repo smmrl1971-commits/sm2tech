@@ -13,7 +13,10 @@ Direção escolhida: **B · Crescimento**. Três barras subindo, que também lem
 | `simbolo.svg` | Só as barras, sem fundo |
 | `icone-app.svg` | Símbolo em quadrado arredondado (ícone de app, favicon) |
 | `avatar.svg`, `avatar-1024.png`, `avatar-400.png` | Foto de perfil (Instagram, WhatsApp Business, LinkedIn, Facebook) |
-| `assinatura-email.html` | Assinatura de email |
+| `assinatura-silvio.html` | Assinatura do Silvio Lima (CEO) |
+| `assinatura-contato.html` | Assinatura de contato@sm2tech.com.br |
+| `assinatura-financeiro.html` | Assinatura de financeiro@sm2tech.com.br |
+| `assinatura-comercial.html` | Assinatura de comercial@sm2tech.com.br |
 | `assinatura-simbolo.png` | Imagem usada pela assinatura (servida em sm2tech.com.br/brand/) |
 
 Os textos dos logos estão convertidos em curvas, então os SVGs aparecem iguais em qualquer computador, mesmo sem a fonte instalada.
@@ -37,6 +40,8 @@ Ambas gratuitas no Google Fonts.
 
 ## Como instalar a assinatura no Gmail
 
-1. Abra `https://sm2tech.com.br/brand/assinatura-email.html` no navegador.
+Todas usam o WhatsApp (34) 99692-7676. A assinatura do Silvio usa o email contato@; troque se ele tiver um email próprio.
+
+1. Abra a assinatura desejada no navegador, por exemplo `https://sm2tech.com.br/brand/assinatura-financeiro.html`.
 2. Selecione toda a assinatura com o mouse e copie (Ctrl+C).
 3. No Gmail: Configurações > Ver todas as configurações > Geral > Assinatura > Criar nova. Cole (Ctrl+V) e salve.
