@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sm2tech | Gestão do negócio na palma da mão</title>
+<meta name="description" content="sm2tech: gestão do negócio na palma da mão. Controle vendas, clientes e finanças da sua empresa direto do celular.">
+<meta property="og:title" content="sm2tech | Gestão do negócio na palma da mão">
+<meta property="og:description" content="Controle vendas, clientes e finanças da sua empresa direto do celular.">
+<meta property="og:url" content="https://sm2tech.com.br">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5cff'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3Esm%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --azul: #0b5cff;
+    --azul-escuro: #0a2540;
+    --verde: #12b886;
+    --texto: #1f2937;
+    --suave: #6b7280;
+    --fundo: #f5f8ff;
+    --raio: 16px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--texto); line-height: 1.6; background: #fff; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+  header { position: sticky; top: 0; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); border-bottom: 1px solid #e5e7eb; z-index: 10; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { font-weight: 800; font-size: 1.4rem; color: var(--azul-escuro); letter-spacing: -.5px; }
+  .logo span { color: var(--azul); }
+  nav a { margin-left: 24px; font-weight: 500; color: var(--suave); }
+  nav a:hover { color: var(--azul); }
+  .btn { display: inline-block; padding: 12px 24px; border-radius: 999px; font-weight: 600; transition: transform .15s, box-shadow .15s; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(11,92,255,.25); }
+  .btn-primario { background: var(--azul); color: #fff; }
+  .btn-whats { background: var(--verde); color: #fff; }
+  .btn-claro { background: #fff; color: var(--azul); border: 2px solid var(--azul); }
+
+  .hero { background: linear-gradient(160deg, var(--fundo), #fff 70%); padding: 80px 0 64px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+  .selo { display: inline-block; background: #e6eeff; color: var(--azul); font-weight: 600; font-size: .85rem; padding: 6px 14px; border-radius: 999px; margin-bottom: 18px; }
+  .hero h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1.15; color: var(--azul-escuro); letter-spacing: -1px; }
+  .hero h1 em { font-style: normal; color: var(--azul); }
+  .hero p { font-size: 1.15rem; color: var(--suave); margin: 18px 0 30px; max-width: 520px; }
+  .acoes { display: flex; gap: 12px; flex-wrap: wrap; }
+
+  .celular { justify-self: center; width: 260px; height: 520px; border-radius: 40px; background: var(--azul-escuro); padding: 14px; box-shadow: 0 30px 60px rgba(10,37,64,.25); }
+  .tela { width: 100%; height: 100%; border-radius: 28px; background: #fff; padding: 22px 16px; display: flex; flex-direction: column; gap: 12px; }
+  .tela .ola { font-size: .8rem; color: var(--suave); }
+  .tela .saldo { background: var(--azul); color: #fff; border-radius: 14px; padding: 14px; }
+  .tela .saldo small { opacity: .8; font-size: .75rem; }
+  .tela .saldo strong { display: block; font-size: 1.5rem; }
+  .tela .linha { display: flex; justify-content: space-between; font-size: .8rem; padding: 10px 12px; background: var(--fundo); border-radius: 10px; }
+  .tela .linha b.pos { color: var(--verde); }
+  .tela .linha b.neg { color: #e03131; }
+  .barras { display: flex; align-items: flex-end; gap: 8px; height: 90px; padding: 0 6px; margin-top: auto; }
+  .barras i { flex: 1; background: #c7d7ff; border-radius: 6px 6px 0 0; }
+  .barras i:nth-child(5) { background: var(--azul); }
+
+  section { padding: 80px 0; }
+  .titulo { text-align: center; max-width: 640px; margin: 0 auto 48px; }
+  .titulo h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--azul-escuro); letter-spacing: -.5px; }
+  .titulo p { color: var(--suave); margin-top: 10px; }
+
+  .grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .card { background: #fff; border: 1px solid #e5e7eb; border-radius: var(--raio); padding: 28px; transition: box-shadow .2s, transform .2s; }
+  .card:hover { box-shadow: 0 12px 30px rgba(10,37,64,.08); transform: translateY(-3px); }
+  .icone { width: 48px; height: 48px; border-radius: 12px; background: #e6eeff; display: grid; place-items: center; font-size: 1.4rem; margin-bottom: 16px; }
+  .card h3 { color: var(--azul-escuro); margin-bottom: 8px; }
+  .card p { color: var(--suave); font-size: .95rem; }
+
+  .passos { background: var(--fundo); }
+  .passos .grade { counter-reset: passo; }
+  .passo { text-align: center; padding: 12px; }
+  .passo::before { counter-increment: passo; content: counter(passo); display: grid; place-items: center; width: 52px; height: 52px; margin: 0 auto 16px; border-radius: 50%; background: var(--azul); color: #fff; font-weight: 700; font-size: 1.3rem; }
+  .passo h3 { color: var(--azul-escuro); margin-bottom: 6px; }
+  .passo p { color: var(--suave); }
+
+  .contato { background: var(--azul-escuro); color: #fff; text-align: center; border-radius: 28px; padding: 64px 24px; }
+  .contato h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+  .contato p { opacity: .8; margin: 12px auto 28px; max-width: 520px; }
+  .contato .acoes { justify-content: center; }
+
+  footer { padding: 32px 0; color: var(--suave); font-size: .9rem; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+  @media (max-width: 860px) {
+    .hero .wrap, .grade { grid-template-columns: 1fr; }
+    .celular { width: 220px; height: 440px; }
+    nav a:not(.btn) { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="logo">sm2<span>tech</span></a>
+    <nav>
+      <a href="#solucoes">Soluções</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#contato" class="btn btn-primario">Fale conosco</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="selo">Tecnologia para pequenos e médios negócios</span>
+        <h1>Gestão do negócio <em>na palma da mão</em></h1>
+        <p>Controle vendas, clientes e finanças da sua empresa direto do celular, de forma simples e sem planilhas complicadas.</p>
+        <div class="acoes">
+          <a href="#contato" class="btn btn-primario">Quero conhecer</a>
+          <a href="#solucoes" class="btn btn-claro">Ver soluções</a>
+        </div>
+      </div>
+      <div class="celular" aria-hidden="true">
+        <div class="tela">
+          <div class="ola">Olá! Resumo de hoje</div>
+          <div class="saldo"><small>Saldo do mês</small><strong>R$ 18.450</strong></div>
+          <div class="linha"><span>Vendas</span><b class="pos">+ R$ 2.380</b></div>
+          <div class="linha"><span>Fornecedores</span><b class="neg">- R$ 640</b></div>
+          <div class="linha"><span>Novos clientes</span><b>7</b></div>
+          <div class="barras"><i style="height:40%"></i><i style="height:55%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:95%"></i><i style="height:60%"></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="solucoes">
+    <div class="wrap">
+      <div class="titulo">
+        <h2>Tudo o que o seu negócio precisa, em um só lugar</h2>
+        <p>Ferramentas pensadas para quem quer menos burocracia e mais tempo para crescer.</p>
+      </div>
+      <div class="grade">
+        <div class="card"><div class="icone">💰</div><h3>Financeiro</h3><p>Entradas, saídas e contas a pagar e receber sempre atualizadas, com relatórios claros.</p></div>
+        <div class="card"><div class="icone">🤝</div><h3>Clientes e vendas</h3><p>Cadastro de clientes, histórico de compras e acompanhamento de cada negociação.</p></div>
+        <div class="card"><div class="icone">📱</div><h3>Acesso pelo celular</h3><p>Acompanhe os números da empresa de onde estiver, a qualquer hora.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona" class="passos">
+    <div class="wrap">
+      <div class="titulo">
+        <h2>Como funciona</h2>
+        <p>Começar é rápido e você conta com a gente em cada etapa.</p>
+      </div>
+      <div class="grade">
+        <div class="passo"><h3>Conversa inicial</h3><p>Entendemos a rotina e as necessidades do seu negócio.</p></div>
+        <div class="passo"><h3>Configuração</h3><p>Deixamos tudo pronto e adaptado ao seu jeito de trabalhar.</p></div>
+        <div class="passo"><h3>Gestão na mão</h3><p>Você acompanha e decide com informação, direto do celular.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="wrap">
+      <div class="contato">
+        <h2>Vamos colocar a gestão do seu negócio na palma da mão?</h2>
+        <p>Fale com a sm2tech e descubra a solução ideal para a sua empresa.</p>
+        <div class="acoes">
+          <!-- TODO: trocar pelo número de WhatsApp e e-mail reais -->
+          <a href="https://wa.me/55XXXXXXXXXXX" class="btn btn-whats">Chamar no WhatsApp</a>
+          <a href="mailto:contato@sm2tech.com.br" class="btn btn-claro">contato@sm2tech.com.br</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><strong>sm2tech</strong> · Gestão do negócio na palma da mão</span>
+    <span>© <span id="ano">2026</span> sm2tech. Todos os direitos reservados.</span>
+  </div>
+</footer>
+<script>document.getElementById('ano').textContent = new Date().getFullYear();</script>
+</body>
+</html>
