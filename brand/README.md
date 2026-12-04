@@ -1,6 +1,6 @@
 # Marca sm2tech (rascunho)
 
-Direção escolhida: **B · Crescimento**. Três barras subindo, que também lembram um "m".
+Direção escolhida: **S na palma**. Marca irmã do Grupo SM2: o S em faixas verdes do grupo dentro de um celular azul, ligando o grupo ao slogan "gestão do negócio na palma da mão".
 
 > Rascunho: a marca ainda não passou por análise jurídica (INPI). Não registre nem imprima em grande quantidade antes disso.
 
@@ -9,8 +9,9 @@ Direção escolhida: **B · Crescimento**. Três barras subindo, que também lem
 | Arquivo | Uso |
 |---|---|
 | `logo-sm2tech.svg` / `.png` | Logo principal, para fundos claros |
-| `logo-sm2tech-negativo.svg` | Logo branco, para fundos escuros (marinho) |
-| `simbolo.svg` | Só as barras, sem fundo |
+| `logo-sm2tech-negativo.svg` | Logo para fundos escuros (marinho) |
+| `logo-sm2tech-sem-selo.svg` | Logo sem a linha "uma empresa Grupo SM2", para tamanhos pequenos (topo do site) |
+| `simbolo.svg` / `simbolo-negativo.svg` | Só o símbolo (celular com S), para fundo claro / escuro |
 | `icone-app.svg` | Símbolo em quadrado arredondado (ícone de app, favicon) |
 | `avatar.svg`, `avatar-1024.png`, `avatar-400.png` | Foto de perfil (Instagram, WhatsApp Business, LinkedIn, Facebook) |
 | `assinatura-silvio.html` | Assinatura do Silvio Lima (CEO) |
@@ -25,15 +26,18 @@ Os textos dos logos estão convertidos em curvas, então os SVGs aparecem iguais
 
 | Nome | Hex | Uso |
 |---|---|---|
-| Marinho | `#0A2540` | Textos do logo, fundos escuros, avatar |
-| Verde lucro | `#12B886` | Barra mais alta, destaques (não usar em texto pequeno sobre branco) |
-| Azul sm2 | `#0B5CFF` | Barras, botões e links |
+| Azul SM2 | `#004AAD` | Celular do símbolo, "sm2" do logo, botões e links |
+| Verde SM2 | `#008037` | S do símbolo, "tech" do logo, WhatsApp e destaques |
+| Marinho | `#0A2540` | Fundos escuros e títulos |
+| Verde digital | `#3CCF7E` | Verde sobre fundo escuro (versão negativa) |
 | Gelo | `#F6F7F4` | Fundo claro de seções |
+
+Azul e verde vêm do logo do Grupo SM2.
 
 ## Tipografia
 
-- **Space Grotesk** (Bold e Regular): logo e títulos.
-- **Inter**: textos, telas do app.
+- **Poppins** (Bold no logo, Medium no selo): logo e títulos. Próxima da letra do Grupo SM2.
+- **Inter**: textos e telas do app.
 - Em emails: Arial (as fontes acima não funcionam em todos os leitores de email).
 
 Ambas gratuitas no Google Fonts.
