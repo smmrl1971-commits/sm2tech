@@ -143,14 +143,33 @@
     section { padding: 72px 0; }
   }
   @media (max-width: 420px) { .logo img { width: 132px; } nav .btn { padding: 10px 12px; } }
+
+  :root{--verde:#087c52;--verde-escuro:#05603e;--azul:#125c87;--gelo:#f7f7f2;--suave:#516474}
+  html{scroll-padding-top:120px} .pular{position:fixed;left:16px;top:-100px;background:white;padding:12px;z-index:30}.pular:focus{top:12px}
+  a:focus-visible,summary:focus-visible{outline:3px solid #119c72;outline-offset:5px}
+  header{border-bottom:1px solid #e7eee9} header .wrap{gap:20px}
+  .hero{padding:64px 0 72px;background:radial-gradient(ellipse at 90% 30%,#dbeee5 0,transparent 58%),#f7f7f2}
+  .hero .wrap{grid-template-columns:1.15fr .85fr;gap:64px}.hero h1{font-size:clamp(2.4rem,4.2vw,3.8rem);line-height:1.12;letter-spacing:-.045em}.hero h1 .destaque{color:var(--verde)}
+  .hero p.lead{font-size:1.08rem;line-height:1.8}.provas{gap:12px 24px;margin-top:28px}.provas div{font-size:.875rem}
+  .hero-visual{position:relative;display:flex;flex-direction:column;align-items:center;min-width:0}.boas-vindas{display:flex;align-items:center;gap:14px;margin-bottom:22px;align-self:stretch}.boas-vindas img{width:82px;height:82px;border-radius:50%;box-shadow:0 8px 24px #0a254025}.boas-vindas strong{display:block;color:var(--marinho);font-size:1.05rem}.boas-vindas span{display:block;font-size:.875rem;color:var(--suave)}
+  .celular{width:282px;border-radius:36px;box-shadow:0 28px 55px #0a254026;transform:rotate(2deg)}.tela{min-height:470px;border-radius:26px;gap:12px}.tela-topo img{width:100px}.legenda{margin-top:22px;font-size:.8rem;color:var(--suave);text-align:center}.ola,.linha-item,.grafico small{font-size:.875rem}.saldo small,.saldo em{font-size:.8rem}
+  .faixa{background:var(--marinho);color:#d9ece6}.faixa .wrap{display:flex;justify-content:space-between;gap:24px;padding-top:24px;padding-bottom:24px;font-size:.95rem}.faixa span::before{content:'✓';color:#77d8ac;margin-right:12px}
+  .titulo h2{letter-spacing:-.035em}.card{padding:32px;border-top:3px solid #94c5ad}.card p{font-size:1rem}.beneficios{padding-left:20px;margin-top:20px;color:var(--texto);font-size:.95rem}.beneficios li{margin-top:10px}.beneficios li::marker{color:var(--verde)}
+  .passos{background:#eef4ef}.etapa{display:inline-block;color:var(--verde-escuro);font-size:.875rem;font-weight:600;margin-bottom:20px}.passo{border:1px solid #d9e5dd}.passo h3{margin-bottom:14px}.duvidas{padding-bottom:0}.perguntas{border-top:1px solid var(--linha)}details{padding:22px 0;border-bottom:1px solid var(--linha)}summary{cursor:pointer;font-weight:600;color:var(--marinho);padding-right:12px}details p{max-width:760px;margin-top:14px;color:var(--suave)}
+  #contato{padding-bottom:0}.contato{background:radial-gradient(ellipse at right,#174d51,var(--marinho) 75%)}.contato .celu{width:260px;height:auto;aspect-ratio:1}.contato .dados{font-size:1rem}.voltar{display:inline-block;color:var(--verde);margin-top:8px;text-decoration:underline;text-underline-offset:4px}
+  footer{padding-bottom:112px} .whatsapp-fixo{position:fixed;right:22px;bottom:22px;z-index:20;display:flex;align-items:center;gap:12px;background:#fff;color:var(--marinho);padding:8px 18px 8px 8px;border:1px solid #cddfd4;border-radius:48px;box-shadow:0 8px 30px #0a254025;font-size:.875rem;font-weight:600}.whatsapp-fixo img{border-radius:50%;display:block}.whatsapp-fixo small{display:block;font-size:.8rem;font-weight:400;color:var(--verde-escuro)}
+  @media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:48px}.hero{padding:44px 0 56px}.hero h1{max-width:650px}.hero-visual{max-width:440px;width:100%;justify-self:center}.boas-vindas{justify-content:center}.faixa .wrap{flex-wrap:wrap;justify-content:center}.grade{gap:16px}.contato .celu{width:190px}.contato{gap:32px}}
+  @media(max-width:520px){.wrap{padding-left:20px;padding-right:20px}header .wrap{min-height:86px;gap:12px}.logo img{width:132px}nav .btn{font-size:.875rem;padding:10px 12px}.hero h1{font-size:2.4rem}.acoes .btn{justify-content:center;width:100%}.faixa .wrap{align-items:flex-start;flex-direction:column;gap:12px}.card{padding:26px}.titulo{margin-bottom:30px}section{padding:56px 0}.contato{padding:36px 24px}.whatsapp-fixo{bottom:12px;right:12px;padding:6px 14px 6px 6px}.whatsapp-fixo img{width:44px;height:44px}footer{margin-top:56px}.hero .eyebrow{font-size:.75rem}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.btn:hover,.card:hover{transform:none}}
 </style>
 </head>
 <body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header id="topo">
   <div class="wrap">
     <a href="#" class="logo" aria-label="sm2tech, início"><img src="brand/logo-sm2tech-moderno.png" alt="sm2tech"></a>
-    <nav>
+    <nav aria-label="Navegação principal">
       <a href="#solucoes" class="link">Soluções</a>
       <a href="#como-funciona" class="link">Como funciona</a>
       <a href="#contato" class="link">Contato</a>
@@ -159,17 +178,17 @@
   </div>
 </header>
 
-<main>
+<main id="conteudo">
   <div class="hero">
     <div class="wrap">
       <div>
         <span class="eyebrow">Tecnologia para pequenos e médios negócios</span>
-        <h1>Gestão do negócio <span class="destaque">na palma da mão</span></h1>
-        <p class="lead">Controle vendas, clientes e finanças da sua empresa direto do celular, de forma simples e sem planilhas complicadas.</p>
+        <h1>Seu negócio mais organizado.<br><span class="destaque">Sua gestão na palma da mão.</span></h1>
+        <p class="lead">Acompanhe as finanças, organize seus clientes e cuide das vendas em uma rotina mais simples. A SM2 Tech aproxima a tecnologia do dia a dia da sua empresa.</p>
         <div class="acoes">
           <a href="https://wa.me/5534996927676?text=Ol%C3%A1!%20Quero%20conhecer%20a%20sm2tech." class="btn btn-whats" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.5 11.5 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.7-.3Z"/></svg>
-            Fale pelo WhatsApp
+            Quero conhecer o sistema
           </a>
           <a href="#solucoes" class="btn btn-contorno">Conheça as soluções</a>
         </div>
@@ -180,7 +199,7 @@
         </div>
       </div>
 
-      <div class="celular" aria-hidden="true">
+      <div class="hero-visual"><div class="boas-vindas"><img src="brand/mascote/bit-3d.png" alt="Bit, o assistente da SM2 Tech" width="1024" height="1024"><div><strong>Olá, eu sou o Bit!</strong><span>Vamos simplificar sua gestão?</span></div></div><div class="celular" aria-hidden="true">
         <div class="tela">
           <div class="tela-topo"><img src="brand/logo-sm2tech-moderno.png" alt=""><span>SL</span></div>
           <div class="ola">Bom dia! Este é o resumo de hoje</div>
@@ -198,32 +217,34 @@
             <div class="barras"><i style="height:38%"></i><i style="height:50%"></i><i style="height:44%"></i><i style="height:62%"></i><i style="height:74%"></i><i style="height:96%"></i></div>
           </div>
         </div>
-      </div>
+      </div><p class="legenda">Visualização ilustrativa · dados de exemplo</p></div>
     </div>
   </div>
+
+  <div class="faixa"><div class="wrap"><span>Mais clareza nas finanças</span><span>Mais organização nas vendas</span><span>Mais mobilidade na rotina</span></div></div>
 
   <section id="solucoes">
     <div class="wrap">
       <div class="titulo">
         <span class="eyebrow">Soluções</span>
-        <h2>Tudo o que o seu negócio precisa, em um só lugar</h2>
-        <p>Ferramentas pensadas para quem quer menos burocracia e mais tempo para fazer a empresa crescer.</p>
+        <h2>Menos tarefas espalhadas.<br>Mais controle do seu negócio.</h2>
+        <p>Do primeiro contato com o cliente ao acompanhamento das contas, conheça as soluções para organizar sua rotina.</p>
       </div>
       <div class="grade">
         <div class="card">
           <div class="icone verde"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/><path d="M15 8h5v5"/></svg></div>
           <h3>Financeiro</h3>
-          <p>Entradas, saídas, contas a pagar e a receber sempre atualizadas, com relatórios claros para decidir melhor.</p>
+          <p>Veja o que entra, o que sai e quais contas precisam da sua atenção.</p><ul class="beneficios"><li>Contas a pagar e a receber</li><li>Acompanhamento do fluxo de caixa</li><li>Relatórios para apoiar decisões</li></ul>
         </div>
         <div class="card">
           <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M17 11a3 3 0 1 0 0-6"/><path d="M22 21a6 6 0 0 0-4-5.6"/></svg></div>
           <h3>Clientes e vendas</h3>
-          <p>Cadastro de clientes, histórico de compras e acompanhamento de cada negociação, do primeiro contato ao fechamento.</p>
+          <p>Mantenha as informações dos clientes e das negociações organizadas.</p><ul class="beneficios"><li>Cadastro e histórico de clientes</li><li>Acompanhamento das oportunidades</li><li>Mais clareza em cada negociação</li></ul>
         </div>
         <div class="card">
           <div class="icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
           <h3>Acesso pelo celular</h3>
-          <p>Acompanhe os números da empresa de onde estiver, a qualquer hora, sem depender do computador do escritório.</p>
+          <p>Leve as informações da empresa com você e acompanhe a rotina onde estiver.</p><ul class="beneficios"><li>Consulta pelo celular</li><li>Visão dos números do negócio</li><li>Mais autonomia no dia a dia</li></ul>
         </div>
       </div>
     </div>
@@ -233,23 +254,24 @@
     <div class="wrap">
       <div class="titulo centro">
         <span class="eyebrow">Como funciona</span>
-        <h2>Começar é rápido, e você conta com a gente em cada etapa</h2>
+        <h2>Tecnologia com acompanhamento próximo.</h2>
       </div>
       <div class="trilha">
-        <div class="passo"><span class="num">01</span><h3>Conversa inicial</h3><p>Entendemos a rotina e as necessidades do seu negócio.</p></div>
-        <div class="passo"><span class="num">02</span><h3>Configuração</h3><p>Deixamos tudo pronto e adaptado ao seu jeito de trabalhar.</p></div>
-        <div class="passo"><span class="num">03</span><h3>Gestão na mão</h3><p>Você acompanha os resultados e decide com informação, direto do celular.</p></div>
+        <div class="passo"><span class="etapa">Vamos conversar</span><h3>Conversa inicial</h3><p>Entendemos a rotina e as necessidades do seu negócio.</p></div>
+        <div class="passo"><span class="etapa">Do seu jeito</span><h3>Configuração</h3><p>Deixamos tudo pronto e adaptado ao seu jeito de trabalhar.</p></div>
+        <div class="passo"><span class="etapa">Na sua rotina</span><h3>Gestão na mão</h3><p>Você acompanha os resultados e decide com informação, direto do celular.</p></div>
       </div>
     </div>
   </section>
 
+  <section class="duvidas" id="duvidas"><div class="wrap"><div class="titulo"><span class="eyebrow">Dúvidas frequentes</span><h2>Antes de começar, vamos esclarecer.</h2></div><div class="perguntas"><details><summary>Posso acompanhar a gestão pelo celular?</summary><p>Sim. A proposta da SM2 Tech é facilitar o acompanhamento de clientes, vendas e finanças pelo celular. Na apresentação, mostramos como isso funciona na prática.</p></details><details><summary>Qual solução faz sentido para minha empresa?</summary><p>Começamos entendendo sua rotina e suas prioridades. Assim, podemos apresentar os recursos que atendem às necessidades do seu negócio.</p></details><details><summary>Como conhecer o sistema e pedir uma proposta?</summary><p>Fale pelo WhatsApp (34) 99692-7676 ou pelo e-mail contato@sm2tech.com.br. Conte um pouco sobre sua empresa para conversarmos sobre uma apresentação e uma proposta.</p></details></div></div></section>
   <section id="contato">
     <div class="wrap">
       <div class="contato">
         <div>
           <span class="eyebrow" style="color:#7ee2c3">Contato</span>
-          <h2 style="margin-top:12px">Vamos colocar a gestão do seu negócio na palma da mão?</h2>
-          <p>Fale com a sm2tech e descubra a solução ideal para a sua empresa.</p>
+          <h2 style="margin-top:12px">Vamos simplificar a gestão da sua empresa?</h2>
+          <p>Conte como sua empresa funciona. Vamos conversar sobre suas necessidades e apresentar as soluções da SM2 Tech.</p>
           <div class="acoes">
             <a href="https://wa.me/5534996927676?text=Ol%C3%A1!%20Quero%20conhecer%20a%20sm2tech." class="btn btn-whats" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.5 11.5 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.7-.3Z"/></svg>
@@ -271,11 +293,12 @@
 <footer>
   <div class="wrap">
     <img src="brand/logo-sm2tech-moderno.png" alt="sm2tech">
-    <span>Gestão do negócio na palma da mão</span>
+    <span>Gestão do negócio na palma da mão<br><a class="voltar" href="#topo">Voltar ao início</a></span>
     <span>© <span id="ano">2026</span> sm2tech. Todos os direitos reservados.</span>
   </div>
 </footer>
 
+<a class="whatsapp-fixo" href="https://wa.me/5534996927676?text=Ol%C3%A1!%20Quero%20conhecer%20a%20sm2tech." target="_blank" rel="noopener" aria-label="Conversar com a SM2 Tech pelo WhatsApp"><img src="brand/mascote/bit-3d.png" alt="" width="56" height="56"><span>Fale com a SM2 Tech<small>Pelo WhatsApp</small></span></a>
 <script>
   document.getElementById('ano').textContent = new Date().getFullYear();
   var topo = document.getElementById('topo');
